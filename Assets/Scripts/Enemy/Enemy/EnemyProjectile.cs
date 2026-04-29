@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class EnemyProjectile : EnemyDamage
@@ -19,7 +20,7 @@ public class EnemyProjectile : EnemyDamage
         hit = false;
         lifetime = 0;
         gameObject.SetActive(true);
-        coll.enabled = true;
+        coll.enabled = false;
     }
 
     private void Update()
@@ -43,5 +44,10 @@ public class EnemyProjectile : EnemyDamage
     private void Deactivate()
     {
         gameObject.SetActive(false);
+    }
+
+    internal void SetDirection(float v)
+    {
+        throw new NotImplementedException();
     }
 }
